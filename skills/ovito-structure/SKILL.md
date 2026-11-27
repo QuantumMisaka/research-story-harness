@@ -15,7 +15,7 @@ description: 用 OVITO Python 渲染原子、晶体、催化表面与负载颗�
 
 本包在 Python 3.12、OVITO 3.16.0、ASE 3.26.0 上验证。使用项目隔离环境或已有 `ovitos`；依赖见 `assets/requirements.txt`。不因文档示例声称支持某格式而跳过实际导入检查。
 
-Agent 刚完成结构建模、需要先做交互检查再决定是否出论文图时，按[构模后检查与出图](references/post-model-visualization.md)选择 MatterViz 或 OVITO。
+构模后需要旋转检查、浏览结构或制作快速预览时，可选 [MatterViz 交互检查与快照](references/post-model-visualization.md)。它直接读取原结构；本包的出版图、原子投影和组版继续使用下方 OVITO 流程。
 
 ## 使用附带脚本
 
@@ -56,3 +56,5 @@ python3 <skill>/scripts/structure_render.py actual.cif render-spec.json --out fi
 与 `$scientific-figure` 配合决定图的论证职责；与 `$research-harness` 配合执行源绑定、TOC 组版、文字审计与连续修改。本 skill 自身可单独使用，不要求新建整篇论文。
 
 反应小分子被大球/高光或基底遮住时，可从[催化表面渲染](references/catalyst-surfaces.md)的低高光可选片段起步；它只在Cu上的C/H/O近景有案例证据，不是所有材料的默认风格。
+
+仅需博文封面或独立分子/材料美图时，可用 [structure-cover](../structure-cover/SKILL.md) 的轻量渲染与封面组版，不必启动整套论文 harness；周期结构和占据率仍先在本 skill 准备。
